@@ -1,4 +1,4 @@
-# Contributing to OpenSEO
+# Contributing to SEO
 
 Contributions are very welcome.
 

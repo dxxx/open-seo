@@ -1,9 +1,9 @@
 ---
 title: "Cloudflare Self-Hosting"
-description: "Deploy OpenSEO to your own Cloudflare account for internet-facing, multi-device, or team use."
+description: "Deploy SEO to your own Cloudflare account for internet-facing, multi-device, or team use."
 ---
 
-Host OpenSEO on Cloudflare for internet-facing self-hosting across multiple devices or with your team. It works on Cloudflare's free plan.
+Host SEO on Cloudflare for internet-facing self-hosting across multiple devices or with your team. It works on Cloudflare's free plan.
 
 ## 1) Deploy from GitHub
 
@@ -22,7 +22,7 @@ If deploy fails with `Cannot provision a KV Namespace with the title "open-seo" 
 
 In the Cloudflare dashboard:
 
-1. Go to `Compute` -> `Workers & Pages` -> your OpenSEO Worker.
+1. Go to `Compute` -> `Workers & Pages` -> your SEO Worker.
 2. Open `Settings`.
 3. In `Domains & Routes`, enable `Cloudflare Access` for the `workers.dev` route.
 4. Save the values shown by Cloudflare Access.
@@ -47,17 +47,17 @@ Without a lifecycle rule, cached objects under `dataforseo-cache/` will accumula
 
 1. Open your Worker URL again.
 2. Sign in with Cloudflare Access.
-3. OpenSEO should load after login.
+3. SEO should load after login.
 
 If login fails, re-check the three secrets and Access toggle.
 
 ## Connect the MCP server through Cloudflare Access
 
-Use the same Cloudflare Access application that protects your OpenSEO Worker. Managed OAuth is required for MCP clients and is not enabled by default.
+Use the same Cloudflare Access application that protects your SEO Worker. Managed OAuth is required for MCP clients and is not enabled by default.
 
 1. Open Cloudflare Zero Trust.
 2. Go to `Access controls` -> `Applications`.
-3. Find your OpenSEO application, then select `Edit`.
+3. Find your SEO application, then select `Edit`.
 4. Go to `Additional settings` -> `OAuth`.
 5. Turn on `Managed OAuth`.
 6. In `Managed OAuth settings`, allow the redirect URIs your MCP clients use:
@@ -72,18 +72,18 @@ MCP clients should connect to:
 https://YOUR_WORKER_HOSTNAME/mcp
 ```
 
-## Give teammates access to OpenSEO
+## Give teammates access to SEO
 
 1. Open Cloudflare Zero Trust.
 2. Go to Access -> Applications.
-3. Open your OpenSEO application.
+3. Open your SEO application.
 4. Edit the `Allow` policy.
 5. Add teammate emails (or your company email domain / group).
 6. Save.
 
-After saving, teammates can open your OpenSEO URL and sign in through Cloudflare Access. OpenSEO will use a shared workspace for everyone allowed by the policy.
+After saving, teammates can open your SEO URL and sign in through Cloudflare Access. SEO will use a shared workspace for everyone allowed by the policy.
 
 ## Advanced guides on GitHub
 
 - [Manual deploy with Wrangler](https://github.com/every-app/open-seo/blob/main/docs/SELF_HOSTING_CLOUDFLARE_MANUAL.md): create the Cloudflare resources yourself and deploy with the CLI.
-- [Operations](https://github.com/every-app/open-seo/blob/main/docs/SELF_HOSTING_CLOUDFLARE_OPERATIONS.md): update to the latest OpenSEO version and manage telemetry.
+- [Operations](https://github.com/every-app/open-seo/blob/main/docs/SELF_HOSTING_CLOUDFLARE_OPERATIONS.md): update to the latest SEO version and manage telemetry.

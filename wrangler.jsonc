@@ -95,7 +95,7 @@
   // DATABASE_PROVIDER=postgres is set in .env.local.
   //
   // Running raw `wrangler deploy` against another account? DELETE this block —
-  // the id lives in OpenSEO's account and the deploy fails without access to
+  // the id lives in SEO's account and the deploy fails without access to
   // it. (Alchemy deploys and the Docker image never read it.)
   "hyperdrive": [
     {

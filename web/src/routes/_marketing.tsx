@@ -165,12 +165,12 @@ function MarketingLayout() {
           target="_blank"
           rel="noopener noreferrer"
           className="group flex min-h-11 items-center justify-center gap-2 bg-[#ff6154] px-4 py-2.5 text-center text-sm font-semibold text-white transition-colors hover:bg-[#e9574c] focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-white"
-          aria-label="OpenSEO just launched on Product Hunt. Upvote and comment."
+          aria-label="SEO just launched on Product Hunt. Upvote and comment."
         >
           <span className="inline-flex size-6 shrink-0 items-center justify-center rounded-full bg-white p-0.5">
             <img src="/product-hunt.svg" alt="" className="size-full" />
           </span>
-          <span>OpenSEO just launched on Product Hunt.</span>
+          <span>SEO just launched on Product Hunt.</span>
           <span className="inline-flex items-center gap-1 whitespace-nowrap underline decoration-white/55 underline-offset-4 group-hover:decoration-white">
             Upvote &amp; comment <span aria-hidden="true">&rarr;</span>
           </span>
@@ -183,7 +183,7 @@ function MarketingLayout() {
               to="/"
               className="text-sm font-semibold hover:opacity-80 transition-opacity"
             >
-              OpenSEO
+              SEO
             </Link>
 
             <div className="hidden items-center justify-center gap-5 md:flex">
@@ -235,7 +235,7 @@ function MarketingLayout() {
                   onClick={() => setMobileMenuOpen(false)}
                   className="flex h-11 items-center justify-center rounded-xl bg-neutral-950 px-3 text-sm font-semibold text-white transition-colors hover:bg-neutral-800"
                 >
-                  Try OpenSEO
+                  Try SEO
                 </a>
                 <a
                   href="https://app.openseo.so/sign-in"
@@ -299,12 +299,12 @@ function ResourcesDropdown() {
     {
       label: "MCP",
       href: "/docs/mcp",
-      description: "Connect OpenSEO to AI clients.",
+      description: "Connect SEO to AI clients.",
     },
     {
       label: "Skills",
       href: "/docs/skills",
-      description: "Focused OpenSEO workflows.",
+      description: "Focused SEO workflows.",
     },
   ];
 
@@ -395,7 +395,7 @@ function FeatureDropdown() {
                   className="block rounded-md p-2 transition-colors hover:bg-[#f5f1ec]"
                 >
                   <span className="text-sm font-semibold text-neutral-900">
-                    OpenSEO MCP
+                    SEO MCP
                   </span>
                   <span className="mt-0.5 block text-xs leading-relaxed text-neutral-600">
                     Connect Claude, Codex, and agents.

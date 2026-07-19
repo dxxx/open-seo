@@ -1,9 +1,9 @@
 ---
-title: "Set up OpenSEO MCP"
-description: "Connect OpenSEO MCP to Claude, Codex, and other AI clients."
+title: "Set up SEO MCP"
+description: "Connect SEO MCP to Claude, Codex, and other AI clients."
 ---
 
-OpenSEO MCP lets compatible AI clients call OpenSEO tools for keyword research, SERP inspection, local business research, competitive search intelligence, domain research, backlink overview, saved keywords, rank tracking, and Google Search Console performance and URL inspection.
+SEO MCP lets compatible AI clients call SEO tools for keyword research, SERP inspection, local business research, competitive search intelligence, domain research, backlink overview, saved keywords, rank tracking, and Google Search Console performance and URL inspection.
 
 The hosted MCP server URL is:
 
@@ -11,26 +11,26 @@ The hosted MCP server URL is:
 https://app.openseo.so/mcp
 ```
 
-The first connection sends you through OpenSEO login. After authorization, your MCP client can call OpenSEO tools with the project context and account scopes you approved.
+The first connection sends you through SEO login. After authorization, your MCP client can call SEO tools with the project context and account scopes you approved.
 
-For the most current setup UI and a copyable endpoint, open [AI & MCP in OpenSEO](https://app.openseo.so/ai).
+For the most current setup UI and a copyable endpoint, open [AI & MCP in SEO](https://app.openseo.so/ai).
 
 ## Claude Code
 
-Use user scope to make OpenSEO available across projects. Use local scope for the current repository.
+Use user scope to make SEO available across projects. Use local scope for the current repository.
 
 ```bash
 claude mcp add --transport http --scope user openseo https://app.openseo.so/mcp
 ```
 
-After adding the server, approve the OpenSEO login when prompted.
+After adding the server, approve the SEO login when prompted.
 
 ## Claude Desktop
 
 1. Open Settings -> Connectors.
 2. Click Add custom connector.
 3. Paste `https://app.openseo.so/mcp`.
-4. Approve the OpenSEO login when prompted.
+4. Approve the SEO login when prompted.
 
 Claude Desktop custom connectors require a Claude plan that supports custom connectors.
 
@@ -50,7 +50,7 @@ Claude Desktop custom connectors require a Claude plan that supports custom conn
 }
 ```
 
-4. Approve the OpenSEO login when prompted.
+4. Approve the SEO login when prompted.
 
 ## Codex CLI
 
@@ -67,11 +67,11 @@ Approve the login when prompted.
 1. Open Settings -> Integrations & MCP.
 2. Click Add your own.
 3. Paste `https://app.openseo.so/mcp`.
-4. Approve the OpenSEO login when prompted.
+4. Approve the SEO login when prompted.
 
 ## Available tools
 
-OpenSEO MCP exposes tools for SEO research workflows:
+SEO MCP exposes tools for SEO research workflows:
 
 - Research keywords with volume, difficulty, and CPC.
 - Fetch live Google organic SERP results for keywords.
@@ -79,8 +79,8 @@ OpenSEO MCP exposes tools for SEO research workflows:
 - Compare SERP competitors across a supplied keyword set.
 - Search local businesses near a coordinate, fetch one Maps or Local Finder SERP, and read Google Business Q&A when needed.
 - Hydrate keywords with search volume, difficulty, intent, CPC, and trends.
-- List saved keywords from an OpenSEO project.
-- Save useful keywords back to OpenSEO.
+- List saved keywords from an SEO project.
+- Save useful keywords back to SEO.
 - Read rank tracker configs and latest keyword positions.
 - Summarize a domain's organic footprint.
 - Find keywords a domain already ranks for.
@@ -90,7 +90,7 @@ OpenSEO MCP exposes tools for SEO research workflows:
 
 ## What to do after setup
 
-Once OpenSEO MCP is connected, [set up OpenSEO Agent Skills](/docs/skills/setup). MCP gives your agent access to OpenSEO data. Skills are separate `SKILL.md` files that tell your agent how to use that data for specific SEO jobs.
+Once SEO MCP is connected, [set up SEO Agent Skills](/docs/skills/setup). MCP gives your agent access to SEO data. Skills are separate `SKILL.md` files that tell your agent how to use that data for specific SEO jobs.
 
 Start with one focused workflow instead of asking your agent to "do SEO" broadly.
 
@@ -106,6 +106,6 @@ Start with one focused workflow instead of asking your agent to "do SEO" broadly
 
 If your client cannot connect, check that the server URL is exactly `https://app.openseo.so/mcp`.
 
-If authorization fails, disconnect the OpenSEO server in your client, add it again, and repeat the login flow.
+If authorization fails, disconnect the SEO server in your client, add it again, and repeat the login flow.
 
-If your agent cannot find a project, ask it to list OpenSEO projects first and use the returned project ID in later tool calls.
+If your agent cannot find a project, ask it to list SEO projects first and use the returned project ID in later tool calls.

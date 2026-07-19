@@ -225,8 +225,8 @@ describe("handleSelfHostedOpenSeoMcpRequest", () => {
 
     const serverInfo = client.getServerVersion();
     expect(serverInfo).toMatchObject({
-      name: "OpenSEO MCP",
-      title: "OpenSEO",
+      name: "SEO MCP",
+      title: "SEO",
       websiteUrl: "https://openseo.so",
       icons: [
         {

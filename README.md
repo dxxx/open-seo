@@ -1,22 +1,22 @@
-# OpenSEO
+# SEO
 
 > Open source alternative to Semrush and Ahrefs
 
-OpenSEO is an SEO tool for _the people_. If tools like Semrush or Ahrefs are too expensive or bloated, OpenSEO is a pay-as-you-go alternative that you actually control.
+SEO is a search optimization tool for _the people_. If tools like Semrush or Ahrefs are too expensive or bloated, SEO is a pay-as-you-go alternative that you actually control.
 
 > All-in-one SEO tool for you and your AI agent.
 
-Connect with any agent like Claude Code, OpenClaw or Hermes. We have pre-built skills, but you can build your own to tailor OpenSEO to your needs.
+Connect with any agent like Claude Code, OpenClaw or Hermes. We have pre-built skills, but you can build your own to tailor SEO to your needs.
 
 <img width="1385" height="794" alt="Image" src="https://github.com/user-attachments/assets/fd208249-44ea-4849-bb4b-5fc896aeab73" />
 
 ## Hosted Version
 
-Try OpenSEO for free on our website. If you want to support the project, a hosted subscription is $10/month.
+Try SEO for free on our website. If you want to support the project, a hosted subscription is $10/month.
 
 [openseo.so](https://openseo.so)
 
-## Why use OpenSEO?
+## Why use SEO?
 
 - Best in class MCP and AI Skills.
 - Modern, simple UI.
@@ -34,16 +34,16 @@ Try OpenSEO for free on our website. If you want to support the project, a hoste
 - Site Audits
 - AI Visibility
 
-## OpenSEO MCP & Agent Skills
+## SEO MCP & Agent Skills
 
-OpenSEO exposes an MCP server so AI agents like Claude Code, OpenClaw, and Hermes can use your SEO data directly. Agent Skills are reusable workflows that guide your agent through SEO tasks using the MCP.
+SEO exposes an MCP server so AI agents like Claude Code, OpenClaw, and Hermes can use your SEO data directly. Agent Skills are reusable workflows that guide your agent through SEO tasks using the MCP.
 
-- [Set up OpenSEO MCP](https://openseo.so/docs/mcp)
-- [Set up OpenSEO Agent Skills](https://openseo.so/docs/skills/setup)
+- [Set up SEO MCP](https://openseo.so/docs/mcp)
+- [Set up SEO Agent Skills](https://openseo.so/docs/skills/setup)
 
 ## Self-Hosting
 
-OpenSEO supports two self-hosting paths:
+SEO supports two self-hosting paths:
 
 - **Simple: Docker** for personal use on your own machine (recommended for getting started). See [`docs/SELF_HOSTING_DOCKER.md`](./docs/SELF_HOSTING_DOCKER.md).
 - **Advanced: Cloudflare** for internet-facing self-hosting across multiple devices or with your team (works on the free plan). See [`docs/SELF_HOSTING_CLOUDFLARE.md`](./docs/SELF_HOSTING_CLOUDFLARE.md).
@@ -52,7 +52,7 @@ Either way, you need a DataForSEO API key to get SEO data. See [`docs/DATAFORSEO
 
 ## Costs
 
-OpenSEO needs a [DataForSEO](https://dataforseo.com/?aff=255379) API key so that you can get SEO data. You pay them directly when self hosting.
+SEO needs a [DataForSEO](https://dataforseo.com/?aff=255379) API key so that you can get SEO data. You pay them directly when self hosting.
 
 See [openseo.so/pricing](https://openseo.so/pricing)
 
